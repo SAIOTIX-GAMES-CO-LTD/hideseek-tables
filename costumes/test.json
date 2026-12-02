@@ -2,8 +2,8 @@
   "schema": 1,
   "table": "costumes",
   "channel": "test",
-  "version": 1,
+  "version": 2,
   "rows": [
-    {"id": 1, "CostumeID": 1001, "CharacterRowID": 2, "CostumeType": 1, "CostumeName": "costume.bruum.base", "CostumeIcon": "costume_bruum_base", "CostumePrefab": "", "IsActive": 1, "InGallery": 1}
+    {"id": 1, "CostumeID": 1001, "CharacterRowID": 2, "CostumeType": 1, "CostumeName": "costume.bruum.base", "CostumeIcon": "costume.placeholder", "CostumePrefab": "", "IsActive": 1, "InGallery": 1}
   ]
 }

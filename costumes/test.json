@@ -2,9 +2,11 @@
   "schema": 1,
   "table": "costumes",
   "channel": "test",
-  "version": 3,
+  "version": 4,
   "rows": [
     {"id": 1, "CostumeID": 1001, "CharacterRowID": 2, "CostumeType": 1, "CostumeName": "costume.bruum.base", "CostumeIcon": "costume.placeholder", "CostumePrefab": "", "IsActive": 1, "InGallery": 1},
-    {"id": 2, "CostumeID": 1004, "CharacterRowID": 4, "CostumeType": 1, "CostumeName": "costume.shade.base", "CostumeIcon": "costume.placeholder", "CostumePrefab": "", "IsActive": 1, "InGallery": 1}
+    {"id": 3, "CostumeID": 1002, "CharacterRowID": 2, "CostumeType": 2, "CostumeName": "costume.bruum.red", "CostumeIcon": "costume.placeholder", "CostumePrefab": "Costume_Prefab_Bruum", "IsActive": 1, "InGallery": 1},
+    {"id": 2, "CostumeID": 1004, "CharacterRowID": 4, "CostumeType": 1, "CostumeName": "costume.shade.base", "CostumeIcon": "costume.placeholder", "CostumePrefab": "", "IsActive": 1, "InGallery": 1},
+    {"id": 4, "CostumeID": 1006, "CharacterRowID": 4, "CostumeType": 2, "CostumeName": "costume.shade.red", "CostumeIcon": "costume.placeholder", "CostumePrefab": "Costume_Prefab_Shade", "IsActive": 1, "InGallery": 1}
   ]
 }

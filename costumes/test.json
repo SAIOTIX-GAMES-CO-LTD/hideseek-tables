@@ -1,12 +1,17 @@
 {
-  "schema": 1,
+  "schema": 2,
   "table": "costumes",
   "channel": "test",
-  "version": 4,
+  "version": 5,
   "rows": [
-    {"id": 1, "CostumeID": 1001, "CharacterRowID": 2, "CostumeType": 1, "CostumeName": "costume.bruum.base", "CostumeIcon": "costume.placeholder", "CostumePrefab": "", "IsActive": 1, "InGallery": 1},
-    {"id": 3, "CostumeID": 1002, "CharacterRowID": 2, "CostumeType": 2, "CostumeName": "costume.bruum.red", "CostumeIcon": "costume.placeholder", "CostumePrefab": "Costume_Prefab_Bruum", "IsActive": 1, "InGallery": 1},
-    {"id": 2, "CostumeID": 1004, "CharacterRowID": 4, "CostumeType": 1, "CostumeName": "costume.shade.base", "CostumeIcon": "costume.placeholder", "CostumePrefab": "", "IsActive": 1, "InGallery": 1},
-    {"id": 4, "CostumeID": 1006, "CharacterRowID": 4, "CostumeType": 2, "CostumeName": "costume.shade.red", "CostumeIcon": "costume.placeholder", "CostumePrefab": "Costume_Prefab_Shade", "IsActive": 1, "InGallery": 1}
+    {"id": 1, "CostumeID": 1001, "CostumeSlot": 1, "CharacterRowID": 2, "WeaponRowID": 0, "CostumeType": 1, "CostumeName": "costume.bruum.base", "CostumeIcon": "costume.placeholder", "CostumePrefab": "", "IsActive": 1, "InGallery": 1},
+    {"id": 3, "CostumeID": 1002, "CostumeSlot": 1, "CharacterRowID": 2, "WeaponRowID": 0, "CostumeType": 2, "CostumeName": "costume.bruum.red", "CostumeIcon": "costume.placeholder", "CostumePrefab": "Costume_Prefab_Bruum", "IsActive": 1, "InGallery": 1},
+    {"id": 2, "CostumeID": 1004, "CostumeSlot": 1, "CharacterRowID": 4, "WeaponRowID": 0, "CostumeType": 1, "CostumeName": "costume.shade.base", "CostumeIcon": "costume.placeholder", "CostumePrefab": "", "IsActive": 1, "InGallery": 1},
+    {"id": 4, "CostumeID": 1006, "CostumeSlot": 1, "CharacterRowID": 4, "WeaponRowID": 0, "CostumeType": 2, "CostumeName": "costume.shade.red", "CostumeIcon": "costume.placeholder", "CostumePrefab": "Costume_Prefab_Shade", "IsActive": 1, "InGallery": 1},
+    {"id": 5, "CostumeID": 1011, "CostumeSlot": 1, "CharacterRowID": 1, "WeaponRowID": 0, "CostumeType": 1, "CostumeName": "costume.crunch.base", "CostumeIcon": "costume.placeholder", "CostumePrefab": "", "IsActive": 1, "InGallery": 1},
+    {"id": 6, "CostumeID": 1012, "CostumeSlot": 1, "CharacterRowID": 1, "WeaponRowID": 0, "CostumeType": 2, "CostumeName": "costume.crunch.red", "CostumeIcon": "costume.placeholder", "CostumePrefab": "Costume_Prefab_Crunch", "IsActive": 1, "InGallery": 1},
+    {"id": 7, "CostumeID": 2001, "CostumeSlot": 2, "CharacterRowID": 0, "WeaponRowID": 1, "CostumeType": 1, "CostumeName": "costume.rifle.base", "CostumeIcon": "costume.placeholder", "CostumePrefab": "", "IsActive": 1, "InGallery": 1},
+    {"id": 8, "CostumeID": 2002, "CostumeSlot": 2, "CharacterRowID": 0, "WeaponRowID": 1, "CostumeType": 2, "CostumeName": "costume.rifle.red", "CostumeIcon": "costume.placeholder", "CostumePrefab": "Costume_Weapon_Crunch_Red", "IsActive": 1, "InGallery": 1},
+    {"id": 9, "CostumeID": 2003, "CostumeSlot": 2, "CharacterRowID": 0, "WeaponRowID": 1, "CostumeType": 2, "CostumeName": "costume.rifle.green", "CostumeIcon": "costume.placeholder", "CostumePrefab": "Costume_Weapon_Crunch_Green", "IsActive": 1, "InGallery": 1}
   ]
 }
